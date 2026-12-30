@@ -1,0 +1,20 @@
+KAKO DA DOBIJEŠ APK PREKO GITHUB ACTIONS
+
+1. Napravi prazan GitHub repository.
+2. Otpakuj ceo ZIP i postavi sve fajlove (uključujući skriveni folder .github).
+3. Otvori repository > Actions.
+4. Izaberi "Build 8bit Chess APK" i klikni "Run workflow".
+5. Kada se završi, otvori uspešan workflow run i preuzmi artifact
+   "8bit-chess-debug-apk". U ZIP-u je app-debug.apk.
+
+SUPABASE
+- Projekat je već povezan: URL i javni publishable key su u www/supabase-config.js.
+- Baza, RLS pravila, lock funkcija, Storage bucket i Realtime su već kreirani.
+- U Supabase Dashboard uključi Authentication > Sign In / Providers > Anonymous Sign-Ins.
+- Ne stavljaj service_role/secret ključ u aplikaciju.
+
+NAPOMENA
+- Ovo je debug APK za instalaciju/testiranje, nije potpisan release APK za Play Store.
+- U ovom okruženju nije dostupan Android SDK, a npm paketi nisu mogli da se preuzmu,
+  pa APK nije kompajliran ovde. GitHub Actions workflow pravi APK u GitHub okruženju.
+- Pre javne objave potrebno je ojačati RLS i server-side proveru rezultata/mečeva.

@@ -1,0 +1,13 @@
+{
+  "name": "8bit Chess",
+  "short_name": "8bit Chess",
+  "description": "Šah u 8 bita",
+  "lang": "sr-Latn",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100e25",
+  "theme_color": "#14122b",
+  "icons": []
+}
